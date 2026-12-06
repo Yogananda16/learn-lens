@@ -1,7 +1,5 @@
 # LearnLens – Student Outcomes and Risk Analysis
 
-**Code Sample | Data Scientist – Office of the New York State Attorney General**
-
 **Applicant:** Yogananda Manjunath  
 **Position Reference:** RAD_NYC_DAS_6463
 
