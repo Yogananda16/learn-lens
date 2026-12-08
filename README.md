@@ -1,8 +1,5 @@
 # LearnLens – Student Outcomes and Risk Analysis
 
-**Applicant:** Yogananda Manjunath  
-**Position Reference:** RAD_NYC_DAS_6463
-
 **Technologies:** Python, PostgreSQL, SQL, Excel Power Query, Power BI
 
 **GitHub Repository:** https://github.com/Yogananda16/learn-lens
