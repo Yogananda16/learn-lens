@@ -92,9 +92,6 @@ The project demonstrates an analytical methodology rather than findings about ac
 This project demonstrates my approach to solving data problems:
 
 **Collect data → Clean and validate → Investigate patterns → Identify anomalies → Communicate findings**
-
-These are the same analytical principles I hope to apply when supporting investigations and research at the Office of the New York State Attorney General.
-
 ---
 
 **Developed by Yogananda Manjunath**  
